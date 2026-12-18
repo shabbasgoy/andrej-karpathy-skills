@@ -112,6 +112,11 @@ LLM 经常默默选择一种解释然后执行。这个原则强制明确推理�
 
 这会将指南安装为 Claude Code 插件，使其在你所有项目中可用。
 
+同一个 marketplace 还收录了 [ponytail](https://github.com/DietrichGebert/ponytail)（MIT，作者 Dietrich Gebert），一个"懒惰资深开发者"插件，把"简单优先"推得更远，并附带代码审查、审计和技术债追踪技能：
+```
+/plugin install ponytail@karpathy-skills
+```
+
 **选项 B：CLAUDE.md（按项目）**
 
 新项目：

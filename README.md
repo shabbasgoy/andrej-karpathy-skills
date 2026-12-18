@@ -112,6 +112,11 @@ Then install the plugin:
 
 This installs the guidelines as a Claude Code plugin, making the skill available across all your projects.
 
+The same marketplace also lists [ponytail](https://github.com/DietrichGebert/ponytail) (MIT, by Dietrich Gebert), a "lazy senior dev" plugin that pushes Simplicity First further, with review, audit and debt-tracking skills:
+```
+/plugin install ponytail@karpathy-skills
+```
+
 **Option B: CLAUDE.md (per-project)**
 
 New project:
